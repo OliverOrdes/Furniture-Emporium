@@ -1,0 +1,64 @@
+* {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #eee;
+  padding: 1rem;
+}
+
+p {
+  font-family: sans-serif;
+}
+
+.product {
+  background: white;
+  margin: 0.5 rem 0;
+  border-radius: 0.5rem;
+  padding: 1rem;
+  width: 100%;
+  height: 50%;
+}
+
+.name {
+  background: rgb(94, 94, 167);
+}
+
+.description {
+  padding: 0%;
+  background-color: lightgray;
+  border-radius: 0.5rem;
+}
+
+.price {
+  margin-bottom: 0.5rem;
+}
+
+.price {
+  font-family: serif;
+  font-size: 2rem;
+  color: green;
+}
+
+.price s {
+  font-size: 1rem;
+  color: #917171;
+  font: italic;
+}
+
+.add {
+  background: #145e18;
+  color: white;
+  border: 0;
+  border-radius: 0.5rem;
+  padding: 1.5ch;
+  width: 100%;
+}
+
+.add:hover {
+  cursor: pointer;
+  background: #43af91;
+}
